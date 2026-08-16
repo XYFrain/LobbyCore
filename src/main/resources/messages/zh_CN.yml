@@ -1,0 +1,13 @@
+# LobbyCore 消息配置文件
+# 支持 & 颜色代码和 {placeholder} 占位符
+
+Prefix: "&6[LobbyCore] &r"
+
+# 通用消息
+NoPermission: "&c你没有权限执行此命令"
+PlayerOnly: "&c此命令只能由玩家执行"
+InvalidArgument: "&c无效的参数，请检查命令用法"
+ReloadSuccess: "&a配置重载成功"
+
+# 传送消息
+Teleporting: "&a正在连接服务器 &e{server} &a..."

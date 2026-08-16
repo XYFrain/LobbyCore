@@ -1,0 +1,27 @@
+name: LobbyCore
+version: '${project.version}'
+
+main: com.xycm.frain.lobbyCore.LobbyCore
+api-version: '1.20'
+
+authors: [ Frain ]
+
+commands:
+  lobbycore:
+    description: LobbyCore 主命令
+    usage: /<command> <子命令> [参数]
+    aliases: [lc]
+
+permissions:
+  lobbycore.command.reload:
+    description: 重载配置
+    default: op
+  lobbycore.protection.interact:
+    description: 豁免世界保护：方块/物品/实体交互
+    default: op
+  lobbycore.protection.item:
+    description: 豁免世界保护：丢弃/拾取物品
+    default: op
+  lobbycore.protection.inventory:
+    description: 豁免世界保护：背包点击
+    default: op
